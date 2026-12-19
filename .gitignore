@@ -1,0 +1,14 @@
+# Terraform (state НІКОЛИ не комітимо: там паролі та ключі)
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+# Збірка lambda-пакетів
+lab3/terraform/build/
+# Python / локальне середовище
+__pycache__/
+*.pyc
+.venv/
+.env
