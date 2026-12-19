@@ -25,13 +25,13 @@ resource "aws_subnet" "private" {
 
 resource "aws_security_group" "lambda" {
   name        = "${var.project}-lambda"
-  description = "Lambda-функції, що ходять у базу"
+  description = "Lambda functions"
   vpc_id      = aws_vpc.main.id
 }
 
 resource "aws_security_group" "db" {
   name        = "${var.project}-db"
-  description = "RDS: лише від lambda security group"
+  description = "RDS: only from lambda security group"
   vpc_id      = aws_vpc.main.id
 }
 
